@@ -32,7 +32,7 @@ apt-get install libboost-dev libboost-filesystem-dev \
  build-essential cmake bison flex cppcheck git libhdf5-dev \
  python-numpy python-nose python3-numpy python3-nose
 ```
-Supports Python 3.6+. Windows wheels are built for CPython 3.11 through 3.13.
+Supports Python 3.6+. Windows wheels are built for CPython 3.13.
 
 ### Building
 
