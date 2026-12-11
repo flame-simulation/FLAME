@@ -382,7 +382,11 @@ GLPSParser::parse_file(const char *fname, const bool have_lattice)
         throw std::runtime_error(strm.str());
     }
     try{
+#if defined(_WIN32) || defined(_WIN64)
+        Config *ret = parse_file(have_lattice, fp, fpath.string().c_str());
+#else
         Config *ret = parse_file(have_lattice, fp, fpath.native().c_str());
+#endif
         if(closeme) fclose(fp);
         return ret;
     }catch(...){
